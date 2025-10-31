@@ -1,0 +1,41 @@
+ul{
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    background-color: lightgreen;
+    overflow: hidden;
+}
+li{
+    float: left;
+}
+li a{
+    display: block;
+    padding: 10px;
+    text-decoration: none;
+}
+li a:hover{
+    background-color: black;
+}
+.cars{
+    background-color: brown;
+    padding: 10px;
+    margin: 10px;
+    border: 1px solid black;
+    color: white;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    text-align: center;
+}
+.fruits{
+    background-color: lightgreen;
+    padding: 10px;
+    margin: 10px;
+    border: 1px solid black;
+    text-align: center;
+}
+#computer{
+    background-color: lightgreen;
+    padding: 10px;
+    margin: 10px;
+    border: 1px solid black;
+    text-align: center;
+}
